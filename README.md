@@ -400,7 +400,7 @@ Make sure you have installed:
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/HirPtl10/RouteOps.git
 cd RouteOps
 ```
 
